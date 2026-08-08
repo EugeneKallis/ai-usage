@@ -1,0 +1,17 @@
+{
+  "name": "ai-usage",
+  "version": "0.1.0",
+  "description": "Show current usage and limits for OpenCode Go, OpenAI Codex, and DeepSeek API.",
+  "type": "module",
+  "bin": {
+    "ai-usage": "./bin/ai-usage.mjs"
+  },
+  "scripts": {
+    "check": "node --check bin/ai-usage.mjs && node bin/ai-usage.mjs --self-test",
+    "install-path": "sh scripts/install.sh"
+  },
+  "engines": {
+    "node": ">=18"
+  },
+  "license": "MIT"
+}
